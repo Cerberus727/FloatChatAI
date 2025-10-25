@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pandas
+groq
+langchain
+langchain-core
+langchain-groq
+python-dotenv
+tabulate
+pyarrow
